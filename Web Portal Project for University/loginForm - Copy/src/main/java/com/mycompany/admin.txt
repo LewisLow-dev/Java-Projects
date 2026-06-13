@@ -1,0 +1,2 @@
+Name,password,email,contact number,Ic
+LOW KAH KIN, A001,lkk@gmail.com,999,1234

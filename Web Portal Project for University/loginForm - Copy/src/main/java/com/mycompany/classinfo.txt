@@ -1,0 +1,5 @@
+ClassID,Subject,Start Time,End Time 
+C001,English,13:00,15:00
+C002,Science,14:00,16:00
+C003,Math,15:00,17:00
+C004,English,00:00,00:00

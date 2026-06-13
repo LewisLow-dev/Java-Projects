@@ -1,0 +1,6 @@
+Name, password,email, contact number, subject1,subject2,subject3,month of enrollment, IC, level
+LOW KAH KIN, S001,lowKahKin@gmail.com,911,English,-,-,July,IC001,7
+TAN LEIK WEE,S002,tanLeikWee@gmail.com,018-567,Malay,English,-, May,IC001,8
+CLEMENT,S004,flyingDino@gmail.com,016-456,Science,Math,Malay,Jan,IC001,6
+Lee Shang te,S006,shangte@gmail.com,016-334,Science,English,Malay,July,IC001,7
+Renee Yong,S005,ry@gmail.com,014-12443,History,Math,English,Apr,IC0012,1

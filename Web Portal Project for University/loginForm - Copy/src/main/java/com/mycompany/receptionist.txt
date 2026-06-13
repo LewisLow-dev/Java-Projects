@@ -1,0 +1,7 @@
+Name,password,email,contact number
+Lewis,R001,lewis@gmail.com,999
+rango,R002,rango@gmail.com,06-1234
+QQ,R003,hh@gmail.com,1234-56
+radar,R004,radar@gmail.com,23-45
+leik wee,R005,babam@gmail.com,018-890
+ted,R006,ted@gmail.com,012-8990

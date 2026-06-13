@@ -1,0 +1,6 @@
+Name,password,email,contact,subject,level,monthIncome
+Mr.Liu,T001,lim@gmail.com,019-234532,Science,3,1500
+Mr.Wee,T002,wee@gmail.com,0134567890,Science,3,1000
+Mr.Low,T003,low@gmail.com,0154326789,English,1,2000
+Ms.Wa,T004,wa@gmail.com,0198765432,History,5,1235
+Ms.Yong,T005,renee@gmail.com,013-6789,English,7,2300

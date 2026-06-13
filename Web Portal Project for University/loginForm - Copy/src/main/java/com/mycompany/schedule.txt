@@ -1,0 +1,4 @@
+Name,schedule
+TAN LEIK WEE,Math - Mon 10AM, Science - Wed 2PM
+CLEMENT,English - Tue 1PM, History - Thu 11AM
+LOW KAH KIN,Biology - Fri 9AM

@@ -1,0 +1,6 @@
+SubjectID,Subject,Charges
+S01,English,35
+S02,Science,40
+S03,Math,45
+S04,History,40
+S05,Malay,35
